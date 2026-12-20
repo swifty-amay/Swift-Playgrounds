@@ -43,7 +43,7 @@ import Playgrounds
 //    for closure in savedClosures { closure() }
     
     //Closure Captures
-    
+
     //1. Default Capture
     var score = 0
     let printScore = {
