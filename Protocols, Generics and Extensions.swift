@@ -20,7 +20,7 @@ import Foundation
             items.append(item)
         }
         func loadAll() -> [T] {
-            items
+            return items
         }
         func removeAll() {
             items.removeAll()
@@ -83,7 +83,5 @@ extension Storage{
     var isEmpty: Bool{
         loadAll().isEmpty
     }
-    
-    
 }
 
